@@ -1,0 +1,77 @@
+{
+  "method": "identity",
+  "markets": {
+    "goals_ou_over_4_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "goals_ou_under_4_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "goals_ou_over_1_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "goals_ou_under_1_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "match_odds_draw": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "draw_no_bet_away": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "match_odds_away": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "goals_ou_over_3_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "goals_ou_under_3_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "match_odds_home": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "draw_no_bet_home": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "corners_ou_over_8_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "corners_ou_under_8_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "btts_yes": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "corners_ou_over_9_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "corners_ou_under_9_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "goals_ou_under_2_5": {
+      "kind": "identity",
+      "method": "identity"
+    },
+    "goals_ou_over_2_5": {
+      "kind": "identity",
+      "method": "identity"
+    }
+  }
+}

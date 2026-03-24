@@ -1,0 +1,6 @@
+{
+  "kind": "scaled_poisson_match_odds",
+  "home_scale": 0.99314352317452,
+  "draw_scale": 1.0544633059196038,
+  "away_scale": 0.9687079254193447
+}

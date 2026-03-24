@@ -1,0 +1,1434 @@
+{
+  "global_home_avg": 1.5287094323238901,
+  "global_away_avg": 1.2246825138391404,
+  "global_total_avg": 2.7533919461630303,
+  "league_table": [
+    {
+      "league": "BelgianPro",
+      "home_avg": 1.5560875512995895,
+      "away_avg": 1.2756497948016416,
+      "total_avg": 2.831737346101231,
+      "matches": 1462
+    },
+    {
+      "league": "Championship",
+      "home_avg": 1.4089372887720615,
+      "away_avg": 1.1205407435223431,
+      "total_avg": 2.5294780322944046,
+      "matches": 2663
+    },
+    {
+      "league": "EPL",
+      "home_avg": 1.5952773201537618,
+      "away_avg": 1.3366282262493137,
+      "total_avg": 2.931905546403075,
+      "matches": 1821
+    },
+    {
+      "league": "Eredivisie",
+      "home_avg": 1.7082481254260395,
+      "away_avg": 1.3571915473755964,
+      "total_avg": 3.065439672801636,
+      "matches": 1467
+    },
+    {
+      "league": "LaLiga",
+      "home_avg": 1.47,
+      "away_avg": 1.116111111111111,
+      "total_avg": 2.5861111111111112,
+      "matches": 1800
+    }
+  ],
+  "team_table": [
+    {
+      "league": "BelgianPro",
+      "team_norm": "anderlecht",
+      "home_matches": 88,
+      "away_matches": 88,
+      "home_attack_strength": 1.1945604395604397,
+      "home_defense_strength": 0.8182529043789096,
+      "away_attack_strength": 1.1285522788203752,
+      "away_defense_strength": 0.7862179487179487
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "antwerp",
+      "home_matches": 88,
+      "away_matches": 88,
+      "home_attack_strength": 1.1410073260073261,
+      "home_defense_strength": 0.8672475424486147,
+      "away_attack_strength": 0.9080764075067024,
+      "away_defense_strength": 0.7125824175824176
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "beerschot va",
+      "home_matches": 34,
+      "away_matches": 33,
+      "home_attack_strength": 0.7872108843537415,
+      "home_defense_strength": 1.2916890080428953,
+      "away_attack_strength": 0.7687177139867913,
+      "away_defense_strength": 1.386352184400965
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "cercle brugge",
+      "home_matches": 87,
+      "away_matches": 85,
+      "home_attack_strength": 0.9568444187391556,
+      "home_defense_strength": 1.0331593057711301,
+      "away_attack_strength": 0.9373691948456282,
+      "away_defense_strength": 0.9566914805624483
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "charleroi",
+      "home_matches": 86,
+      "away_matches": 86,
+      "home_attack_strength": 0.9260042085574001,
+      "home_defense_strength": 0.9190576692715761,
+      "away_attack_strength": 0.9774342593120756,
+      "away_defense_strength": 0.9875333177460839
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "club brugge",
+      "home_matches": 88,
+      "away_matches": 89,
+      "home_attack_strength": 1.415467032967033,
+      "home_defense_strength": 0.7937555853440571,
+      "away_attack_strength": 1.3593654127857162,
+      "away_defense_strength": 0.731736716891356
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "dender",
+      "home_matches": 34,
+      "away_matches": 35,
+      "home_attack_strength": 0.7413082155939299,
+      "home_defense_strength": 1.0677135197242436,
+      "away_attack_strength": 0.9152690317351456,
+      "away_defense_strength": 1.2770355226169179
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "eupen",
+      "home_matches": 52,
+      "away_matches": 52,
+      "home_attack_strength": 0.7652600732600733,
+      "home_defense_strength": 1.3484003574620196,
+      "away_attack_strength": 0.7473994638069705,
+      "away_defense_strength": 1.3007912087912088
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "genk",
+      "home_matches": 90,
+      "away_matches": 88,
+      "home_attack_strength": 1.2226418479479706,
+      "home_defense_strength": 0.8095529900968429,
+      "away_attack_strength": 1.218375781948168,
+      "away_defense_strength": 0.9401831501831502
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "gent",
+      "home_matches": 89,
+      "away_matches": 89,
+      "home_attack_strength": 1.1888705109323667,
+      "home_defense_strength": 0.9229595644122605,
+      "away_attack_strength": 1.0926729498908268,
+      "away_defense_strength": 0.8708643933386202
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "kortrijk",
+      "home_matches": 70,
+      "away_matches": 70,
+      "home_attack_strength": 0.7369625246548324,
+      "home_defense_strength": 1.1980339588918676,
+      "away_attack_strength": 0.8261772186705161,
+      "away_defense_strength": 1.1736263736263737
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "mechelen",
+      "home_matches": 89,
+      "away_matches": 86,
+      "home_attack_strength": 1.1358694913334089,
+      "home_defense_strength": 1.0280202316132778,
+      "away_attack_strength": 0.9273971821345046,
+      "away_defense_strength": 1.0695721299976622
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "oostende",
+      "home_matches": 34,
+      "away_matches": 34,
+      "home_attack_strength": 0.7566091051805338,
+      "home_defense_strength": 1.4969998723349927,
+      "away_attack_strength": 0.8250734073790373,
+      "away_defense_strength": 1.2156357927786499
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "oud heverlee leuven",
+      "home_matches": 87,
+      "away_matches": 89,
+      "home_attack_strength": 0.8891983805668018,
+      "home_defense_strength": 0.9753972061521095,
+      "away_attack_strength": 0.850225256350018,
+      "away_defense_strength": 1.0894935991843209
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "raal la louviere",
+      "home_matches": 14,
+      "away_matches": 15,
+      "home_attack_strength": 0.5681118881118882,
+      "home_defense_strength": 0.7555934681940045,
+      "away_attack_strength": 0.9613241636554377,
+      "away_defense_strength": 0.9345819397993312
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "rwd molenbeek",
+      "home_matches": 18,
+      "away_matches": 18,
+      "home_attack_strength": 0.7773119188503804,
+      "home_defense_strength": 1.3026603423386265,
+      "away_attack_strength": 0.9107032377809858,
+      "away_defense_strength": 1.3705156382079462
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "seraing",
+      "home_matches": 34,
+      "away_matches": 34,
+      "home_attack_strength": 0.5576975405546835,
+      "home_defense_strength": 1.2916890080428953,
+      "away_attack_strength": 0.8250734073790373,
+      "away_defense_strength": 1.3686446886446886
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "st gilloise",
+      "home_matches": 88,
+      "away_matches": 88,
+      "home_attack_strength": 1.2548076923076925,
+      "home_defense_strength": 0.6549374441465594,
+      "away_attack_strength": 1.4388516532618407,
+      "away_defense_strength": 0.6523351648351648
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "st truiden",
+      "home_matches": 86,
+      "away_matches": 87,
+      "home_attack_strength": 0.9260042085574001,
+      "home_defense_strength": 0.9690947464491472,
+      "away_attack_strength": 0.9176351065330888,
+      "away_defense_strength": 0.9839028340080973
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "standard",
+      "home_matches": 86,
+      "away_matches": 89,
+      "home_attack_strength": 0.7209071779284545,
+      "home_defense_strength": 0.8606810792310763,
+      "away_attack_strength": 0.8178988972112434,
+      "away_defense_strength": 1.0364925795853632
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "waregem",
+      "home_matches": 48,
+      "away_matches": 49,
+      "home_attack_strength": 0.9232025117739403,
+      "home_defense_strength": 1.5007085407889695,
+      "away_attack_strength": 0.9792766097549502,
+      "away_defense_strength": 1.2339618276460382
+    },
+    {
+      "league": "BelgianPro",
+      "team_norm": "westerlo",
+      "home_matches": 72,
+      "away_matches": 70,
+      "home_attack_strength": 1.0960879120879121,
+      "home_defense_strength": 1.177882037533512,
+      "away_attack_strength": 1.0673815907059874,
+      "away_defense_strength": 1.1077148492533109
+    },
+    {
+      "league": "Championship",
+      "team_norm": "barnsley",
+      "home_matches": 23,
+      "away_matches": 23,
+      "home_attack_strength": 0.6701802049659537,
+      "home_defense_strength": 1.092914900977255,
+      "away_attack_strength": 0.6898836807056993,
+      "away_defense_strength": 1.2654584221748402
+    },
+    {
+      "league": "Championship",
+      "team_norm": "birmingham",
+      "home_matches": 88,
+      "away_matches": 88,
+      "home_attack_strength": 0.9335604344349682,
+      "home_defense_strength": 1.022240141867739,
+      "away_attack_strength": 0.8270218945487042,
+      "away_defense_strength": 1.1553588086353945
+    },
+    {
+      "league": "Championship",
+      "team_norm": "blackburn",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 0.914161186862805,
+      "home_defense_strength": 1.0196482078085927,
+      "away_attack_strength": 0.9521537837655168,
+      "away_defense_strength": 0.9499471430363192
+    },
+    {
+      "league": "Championship",
+      "team_norm": "blackpool",
+      "home_matches": 46,
+      "away_matches": 46,
+      "home_attack_strength": 0.8973337676695887,
+      "home_defense_strength": 1.1397328964353093,
+      "away_attack_strength": 0.8918367093635191,
+      "away_defense_strength": 1.0682006633499173
+    },
+    {
+      "league": "Championship",
+      "team_norm": "bournemouth",
+      "home_matches": 23,
+      "away_matches": 23,
+      "home_attack_strength": 1.1967724740353531,
+      "home_defense_strength": 0.8626113465363661,
+      "away_attack_strength": 1.2080666781976996,
+      "away_defense_strength": 0.6701802049659537
+    },
+    {
+      "league": "Championship",
+      "team_norm": "bristol city",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 1.0095904033255094,
+      "home_defense_strength": 0.9671525446639783,
+      "away_attack_strength": 0.9671525446639783,
+      "away_defense_strength": 1.0692336636146997
+    },
+    {
+      "league": "Championship",
+      "team_norm": "burnley",
+      "home_matches": 46,
+      "away_matches": 46,
+      "home_attack_strength": 1.252211166390271,
+      "home_defense_strength": 0.5282556349915599,
+      "away_attack_strength": 1.3380498460927415,
+      "away_defense_strength": 0.5161691542288557
+    },
+    {
+      "league": "Championship",
+      "team_norm": "cardiff",
+      "home_matches": 92,
+      "away_matches": 92,
+      "home_attack_strength": 0.7400719616204692,
+      "home_defense_strength": 1.0795174262734586,
+      "away_attack_strength": 0.9635020107238605,
+      "away_defense_strength": 1.1943150319829425
+    },
+    {
+      "league": "Championship",
+      "team_norm": "charlton",
+      "home_matches": 18,
+      "away_matches": 20,
+      "home_attack_strength": 0.7990610136132524,
+      "home_defense_strength": 0.9255258816250774,
+      "away_attack_strength": 0.8594168900804291,
+      "away_defense_strength": 0.9701206975327444
+    },
+    {
+      "league": "Championship",
+      "team_norm": "coventry",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 1.12887692390389,
+      "home_defense_strength": 0.9371550228670557,
+      "away_attack_strength": 1.2071327190393586,
+      "away_defense_strength": 0.938018490978481
+    },
+    {
+      "league": "Championship",
+      "team_norm": "derby",
+      "home_matches": 65,
+      "away_matches": 65,
+      "home_attack_strength": 0.8971251862020622,
+      "home_defense_strength": 0.9042151749972455,
+      "away_attack_strength": 0.9286652098865181,
+      "away_defense_strength": 1.004074539241172
+    },
+    {
+      "league": "Championship",
+      "team_norm": "fulham",
+      "home_matches": 23,
+      "away_matches": 23,
+      "home_attack_strength": 1.5402022147327878,
+      "home_defense_strength": 0.833823402231255,
+      "away_attack_strength": 1.697461731384589,
+      "away_defense_strength": 0.7846567851984317
+    },
+    {
+      "league": "Championship",
+      "team_norm": "huddersfield",
+      "home_matches": 69,
+      "away_matches": 69,
+      "home_attack_strength": 0.9058268490571263,
+      "home_defense_strength": 1.077452038578044,
+      "away_attack_strength": 0.9383726193377668,
+      "away_defense_strength": 1.044090770636613
+    },
+    {
+      "league": "Championship",
+      "team_norm": "hull",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 0.8664465786314527,
+      "home_defense_strength": 1.1246395340978217,
+      "away_attack_strength": 1.0346469687070539,
+      "away_defense_strength": 0.926089838920643
+    },
+    {
+      "league": "Championship",
+      "team_norm": "ipswich",
+      "home_matches": 42,
+      "away_matches": 41,
+      "home_attack_strength": 1.4943390191897656,
+      "home_defense_strength": 0.9631836461126007,
+      "away_attack_strength": 1.3288832959457242,
+      "away_defense_strength": 0.8875048953483313
+    },
+    {
+      "league": "Championship",
+      "team_norm": "leeds",
+      "home_matches": 46,
+      "away_matches": 46,
+      "home_attack_strength": 1.541370528310827,
+      "home_defense_strength": 0.6108876973488234,
+      "away_attack_strength": 1.304997021149836,
+      "away_defense_strength": 0.7396104793492854
+    },
+    {
+      "league": "Championship",
+      "team_norm": "leicester",
+      "home_matches": 42,
+      "away_matches": 42,
+      "home_attack_strength": 1.1962420042643924,
+      "home_defense_strength": 0.9810321715817696,
+      "away_attack_strength": 1.3558512064343162,
+      "away_defense_strength": 0.9407302771855013
+    },
+    {
+      "league": "Championship",
+      "team_norm": "luton",
+      "home_matches": 69,
+      "away_matches": 69,
+      "home_attack_strength": 0.961132417688921,
+      "home_defense_strength": 0.8572429581142718,
+      "away_attack_strength": 0.9383726193377668,
+      "away_defense_strength": 1.0072203915487499
+    },
+    {
+      "league": "Championship",
+      "team_norm": "middlesbrough",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 1.0692336636146997,
+      "home_defense_strength": 0.8396630770270576,
+      "away_attack_strength": 1.3346221866762793,
+      "away_defense_strength": 1.0095904033255094
+    },
+    {
+      "league": "Championship",
+      "team_norm": "millwall",
+      "home_matches": 112,
+      "away_matches": 110,
+      "home_attack_strength": 0.9124578002842928,
+      "home_defense_strength": 0.8772871983914209,
+      "away_attack_strength": 0.9072823419820967,
+      "away_defense_strength": 0.8677744750822161
+    },
+    {
+      "league": "Championship",
+      "team_norm": "norwich",
+      "home_matches": 88,
+      "away_matches": 88,
+      "home_attack_strength": 1.1553588086353945,
+      "home_defense_strength": 1.0687206769436999,
+      "away_attack_strength": 1.1337934260500446,
+      "away_defense_strength": 1.0148865049751246
+    },
+    {
+      "league": "Championship",
+      "team_norm": "nott m forest",
+      "home_matches": 23,
+      "away_matches": 23,
+      "home_attack_strength": 1.2425631061283444,
+      "home_defense_strength": 0.8913992908414772,
+      "away_attack_strength": 1.1217028452823663,
+      "away_defense_strength": 0.6701802049659537
+    },
+    {
+      "league": "Championship",
+      "team_norm": "oxford",
+      "home_matches": 42,
+      "away_matches": 42,
+      "home_attack_strength": 0.84136460554371,
+      "home_defense_strength": 1.1059718498659519,
+      "away_attack_strength": 0.8203954423592494,
+      "away_defense_strength": 1.025900852878465
+    },
+    {
+      "league": "Championship",
+      "team_norm": "peterboro",
+      "home_matches": 23,
+      "away_matches": 23,
+      "home_attack_strength": 0.8762380493844145,
+      "home_defense_strength": 1.2080666781976996,
+      "away_attack_strength": 0.7186716250108105,
+      "away_defense_strength": 1.4944115826397966
+    },
+    {
+      "league": "Championship",
+      "team_norm": "plymouth",
+      "home_matches": 46,
+      "away_matches": 46,
+      "home_attack_strength": 1.2127803443101952,
+      "home_defense_strength": 1.371102671035647,
+      "away_attack_strength": 0.6274141098202761,
+      "away_defense_strength": 1.252211166390271
+    },
+    {
+      "league": "Championship",
+      "team_norm": "portsmouth",
+      "home_matches": 42,
+      "away_matches": 41,
+      "home_attack_strength": 0.8981449893390192,
+      "home_defense_strength": 0.891789544235925,
+      "away_attack_strength": 0.9282021119439735,
+      "away_defense_strength": 1.2930790653148254
+    },
+    {
+      "league": "Championship",
+      "team_norm": "preston",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 0.8843395567182097,
+      "home_defense_strength": 1.094642012300899,
+      "away_attack_strength": 0.8621612183747495,
+      "away_defense_strength": 0.9738044471519952
+    },
+    {
+      "league": "Championship",
+      "team_norm": "qpr",
+      "home_matches": 110,
+      "away_matches": 112,
+      "home_attack_strength": 0.9038637020707602,
+      "home_defense_strength": 1.2476143954196395,
+      "away_attack_strength": 0.9144716264521895,
+      "away_defense_strength": 0.9834332800284293
+    },
+    {
+      "league": "Championship",
+      "team_norm": "reading",
+      "home_matches": 46,
+      "away_matches": 46,
+      "home_attack_strength": 0.9893390191897655,
+      "home_defense_strength": 1.2719441962069309,
+      "away_attack_strength": 0.743098997120445,
+      "away_defense_strength": 1.291641988470347
+    },
+    {
+      "league": "Championship",
+      "team_norm": "rotherham",
+      "home_matches": 46,
+      "away_matches": 46,
+      "home_attack_strength": 0.9499081971096895,
+      "home_defense_strength": 1.106680071492404,
+      "away_attack_strength": 0.5613084599344654,
+      "away_defense_strength": 1.3442164179104479
+    },
+    {
+      "league": "Championship",
+      "team_norm": "sheffield united",
+      "home_matches": 87,
+      "away_matches": 89,
+      "home_attack_strength": 1.1824626865671644,
+      "home_defense_strength": 0.7605757019895584,
+      "away_attack_strength": 1.0485026671457394,
+      "away_defense_strength": 0.8141802035477986
+    },
+    {
+      "league": "Championship",
+      "team_norm": "sheffield weds",
+      "home_matches": 66,
+      "away_matches": 64,
+      "home_attack_strength": 0.7507239382239383,
+      "home_defense_strength": 1.3140895587276284,
+      "away_attack_strength": 0.854799672326482,
+      "away_defense_strength": 1.225031834873253
+    },
+    {
+      "league": "Championship",
+      "team_norm": "southampton",
+      "home_matches": 41,
+      "away_matches": 43,
+      "home_attack_strength": 1.3365334406683784,
+      "home_defense_strength": 0.946414893034962,
+      "away_attack_strength": 1.3292658886610944,
+      "away_defense_strength": 1.1032024750198588
+    },
+    {
+      "league": "Championship",
+      "team_norm": "stoke",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 0.8843395567182097,
+      "home_defense_strength": 0.9896506860116703,
+      "away_attack_strength": 0.9221562619685945,
+      "away_defense_strength": 0.932054164949562
+    },
+    {
+      "league": "Championship",
+      "team_norm": "sunderland",
+      "home_matches": 69,
+      "away_matches": 69,
+      "home_attack_strength": 0.9795676072328525,
+      "home_defense_strength": 1.0426821837679747,
+      "away_attack_strength": 1.0658620869746875,
+      "away_defense_strength": 0.7675629274776398
+    },
+    {
+      "league": "Championship",
+      "team_norm": "swansea",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 0.9916974252387523,
+      "home_defense_strength": 1.0421463491562848,
+      "away_attack_strength": 1.0046494469101315,
+      "away_defense_strength": 1.0751979896436188
+    },
+    {
+      "league": "Championship",
+      "team_norm": "watford",
+      "home_matches": 88,
+      "away_matches": 88,
+      "home_attack_strength": 0.9927066675550819,
+      "home_defense_strength": 0.9478712857462019,
+      "away_attack_strength": 0.9850557138069707,
+      "away_defense_strength": 1.029673063255153
+    },
+    {
+      "league": "Championship",
+      "team_norm": "west brom",
+      "home_matches": 111,
+      "away_matches": 111,
+      "home_attack_strength": 1.0095904033255094,
+      "home_defense_strength": 0.787167413882443,
+      "away_attack_strength": 0.9596531642147474,
+      "away_defense_strength": 0.9618757950941572
+    },
+    {
+      "league": "Championship",
+      "team_norm": "wigan",
+      "home_matches": 23,
+      "away_matches": 23,
+      "home_attack_strength": 0.647284888919458,
+      "home_defense_strength": 1.2656425668079219,
+      "away_attack_strength": 0.8626113465363661,
+      "away_defense_strength": 0.9449239975239012
+    },
+    {
+      "league": "Championship",
+      "team_norm": "wrexham",
+      "home_matches": 20,
+      "away_matches": 18,
+      "home_attack_strength": 1.1982561681388972,
+      "home_defense_strength": 1.2418852929911912,
+      "away_attack_strength": 1.0628222313879152,
+      "away_defense_strength": 0.8536575364933574
+    },
+    {
+      "league": "EPL",
+      "team_norm": "arsenal",
+      "home_matches": 91,
+      "away_matches": 92,
+      "home_attack_strength": 1.3851631634764165,
+      "home_defense_strength": 0.7156030311330228,
+      "away_attack_strength": 1.3069679539852095,
+      "away_defense_strength": 0.6567022375215146
+    },
+    {
+      "league": "EPL",
+      "team_norm": "aston villa",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 1.1255585111006796,
+      "home_defense_strength": 0.9347584306499671,
+      "away_attack_strength": 0.9272013479080035,
+      "away_defense_strength": 0.9419357082007684
+    },
+    {
+      "league": "EPL",
+      "team_norm": "bournemouth",
+      "home_matches": 72,
+      "away_matches": 72,
+      "home_attack_strength": 0.8130421686746988,
+      "home_defense_strength": 0.9136144207066557,
+      "away_attack_strength": 1.053892769104355,
+      "away_defense_strength": 1.2204948364888124
+    },
+    {
+      "league": "EPL",
+      "team_norm": "brentford",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 1.0432448408352022,
+      "home_defense_strength": 1.0254434235535304,
+      "away_attack_strength": 1.0027721753276393,
+      "away_defense_strength": 0.9735948121490291
+    },
+    {
+      "league": "EPL",
+      "team_norm": "brighton",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 0.9545993497800725,
+      "home_defense_strength": 0.9347584306499671,
+      "away_attack_strength": 1.1085713337151297,
+      "away_defense_strength": 0.9735948121490291
+    },
+    {
+      "league": "EPL",
+      "team_norm": "burnley",
+      "home_matches": 53,
+      "away_matches": 53,
+      "home_attack_strength": 0.6655116954939195,
+      "home_defense_strength": 1.2472419413500007,
+      "away_attack_strength": 0.8057100906556031,
+      "away_defense_strength": 1.1382184475607346
+    },
+    {
+      "league": "EPL",
+      "team_norm": "chelsea",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 1.087567586362767,
+      "home_defense_strength": 0.8516305204883675,
+      "away_attack_strength": 1.2068134093606566,
+      "away_defense_strength": 0.8342947547766825
+    },
+    {
+      "league": "EPL",
+      "team_norm": "crystal palace",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 0.8596220379352909,
+      "home_defense_strength": 0.9120871824240764,
+      "away_attack_strength": 0.8969730169401492,
+      "away_defense_strength": 0.8976129626732036
+    },
+    {
+      "league": "EPL",
+      "team_norm": "everton",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 0.7709765468801614,
+      "home_defense_strength": 0.9272013479080035,
+      "away_attack_strength": 0.7156030311330228,
+      "away_defense_strength": 0.9735948121490291
+    },
+    {
+      "league": "EPL",
+      "team_norm": "fulham",
+      "home_matches": 72,
+      "away_matches": 72,
+      "home_attack_strength": 0.9854259896729776,
+      "home_defense_strength": 1.044540879211175,
+      "away_attack_strength": 0.9510219802793755,
+      "away_defense_strength": 0.9619191049913941
+    },
+    {
+      "league": "EPL",
+      "team_norm": "ipswich",
+      "home_matches": 19,
+      "away_matches": 19,
+      "home_attack_strength": 0.6213297634984382,
+      "home_defense_strength": 1.5155056453330897,
+      "away_attack_strength": 0.905900970814693,
+      "away_defense_strength": 1.1785299929878241
+    },
+    {
+      "league": "EPL",
+      "team_norm": "leeds",
+      "home_matches": 53,
+      "away_matches": 53,
+      "home_attack_strength": 0.8196552016026636,
+      "home_defense_strength": 1.2963010358716003,
+      "away_attack_strength": 0.8670339588076026,
+      "away_defense_strength": 1.26153325244773
+    },
+    {
+      "league": "EPL",
+      "team_norm": "leicester",
+      "home_matches": 57,
+      "away_matches": 57,
+      "home_attack_strength": 0.8174341321329273,
+      "home_defense_strength": 1.089918462802604,
+      "away_attack_strength": 0.9748182795019278,
+      "away_defense_strength": 1.3092704885475968
+    },
+    {
+      "league": "EPL",
+      "team_norm": "liverpool",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 1.429485909003981,
+      "home_defense_strength": 0.6551463691973141,
+      "away_attack_strength": 1.4184117261356373,
+      "away_defense_strength": 0.8342947547766825
+    },
+    {
+      "league": "EPL",
+      "team_norm": "luton",
+      "home_matches": 19,
+      "away_matches": 19,
+      "home_attack_strength": 0.94636323070058,
+      "home_defense_strength": 1.3215405216226908,
+      "away_attack_strength": 0.9613195775890927,
+      "away_defense_strength": 1.4106967552750684
+    },
+    {
+      "league": "EPL",
+      "team_norm": "man city",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 1.6510996366418054,
+      "home_defense_strength": 0.7004888656490956,
+      "away_attack_strength": 1.3881833951677829,
+      "away_defense_strength": 0.6063492063492063
+    },
+    {
+      "league": "EPL",
+      "team_norm": "man united",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 1.0432448408352022,
+      "home_defense_strength": 0.8743017687142584,
+      "away_attack_strength": 0.9725438443597851,
+      "away_defense_strength": 1.0179175576765938
+    },
+    {
+      "league": "EPL",
+      "team_norm": "newcastle",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 1.2142040021558094,
+      "home_defense_strength": 0.8894159341981855,
+      "away_attack_strength": 1.0556717545213845,
+      "away_defense_strength": 0.9672629913593769
+    },
+    {
+      "league": "EPL",
+      "team_norm": "norwich",
+      "home_matches": 19,
+      "away_matches": 19,
+      "home_attack_strength": 0.5748964110409893,
+      "home_defense_strength": 1.48779634194589,
+      "away_attack_strength": 0.6010986335554946,
+      "away_defense_strength": 1.2481800216739976
+    },
+    {
+      "league": "EPL",
+      "team_norm": "nott m forest",
+      "home_matches": 72,
+      "away_matches": 72,
+      "home_attack_strength": 0.8287134251290877,
+      "home_defense_strength": 0.9323182004930155,
+      "away_attack_strength": 0.8481511914543961,
+      "away_defense_strength": 1.1578098106712564
+    },
+    {
+      "league": "EPL",
+      "team_norm": "sheffield united",
+      "home_matches": 19,
+      "away_matches": 19,
+      "home_attack_strength": 0.7374131446420602,
+      "home_defense_strength": 1.8757265893666881,
+      "away_attack_strength": 0.7396451504914939,
+      "away_defense_strength": 1.387480079046344
+    },
+    {
+      "league": "EPL",
+      "team_norm": "southampton",
+      "home_matches": 57,
+      "away_matches": 57,
+      "home_attack_strength": 0.6534886799947042,
+      "home_defense_strength": 1.3661589027242271,
+      "away_attack_strength": 0.6985778395803046,
+      "away_defense_strength": 1.2610512379187078
+    },
+    {
+      "league": "EPL",
+      "team_norm": "sunderland",
+      "home_matches": 15,
+      "away_matches": 15,
+      "home_attack_strength": 0.9474219860809697,
+      "home_defense_strength": 0.8032224643635454,
+      "away_attack_strength": 0.6080525883319639,
+      "away_defense_strength": 0.9201676270298584
+    },
+    {
+      "league": "EPL",
+      "team_norm": "tottenham",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 1.1318903318903317,
+      "home_defense_strength": 1.0707859200053118,
+      "away_attack_strength": 1.2219275748445837,
+      "away_defense_strength": 0.9989220953076374
+    },
+    {
+      "league": "EPL",
+      "team_norm": "watford",
+      "home_matches": 19,
+      "away_matches": 19,
+      "home_attack_strength": 0.6909797921846114,
+      "home_defense_strength": 1.5709242521074895,
+      "away_attack_strength": 0.7673544538786938,
+      "away_defense_strength": 1.0160132593867532
+    },
+    {
+      "league": "EPL",
+      "team_norm": "west ham",
+      "home_matches": 91,
+      "away_matches": 91,
+      "home_attack_strength": 0.9102766042525078,
+      "home_defense_strength": 1.138799664682984,
+      "away_attack_strength": 0.9347584306499671,
+      "away_defense_strength": 1.0749039447834627
+    },
+    {
+      "league": "EPL",
+      "team_norm": "wolves",
+      "home_matches": 92,
+      "away_matches": 91,
+      "home_attack_strength": 0.7632667814113597,
+      "home_defense_strength": 1.1124486442070665,
+      "away_attack_strength": 0.7458313621008773,
+      "away_defense_strength": 1.03691302004555
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "ajax",
+      "home_matches": 82,
+      "away_matches": 81,
+      "home_attack_strength": 1.4808282344595194,
+      "home_defense_strength": 0.6455940621686478,
+      "away_attack_strength": 1.4393365651047692,
+      "away_defense_strength": 0.8528744496354816
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "almere city",
+      "home_matches": 34,
+      "away_matches": 34,
+      "home_attack_strength": 0.6225534906700111,
+      "home_defense_strength": 1.34832938700342,
+      "away_attack_strength": 0.6290569467365048,
+      "away_defense_strength": 0.9849409037357959
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "az alkmaar",
+      "home_matches": 81,
+      "away_matches": 82,
+      "home_attack_strength": 1.221212909242537,
+      "home_defense_strength": 0.8846551052771178,
+      "away_attack_strength": 1.1941123946648808,
+      "away_defense_strength": 0.7458322248825042
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "cambuur",
+      "home_matches": 34,
+      "away_matches": 34,
+      "home_attack_strength": 0.7898092197772963,
+      "home_defense_strength": 1.383415847504245,
+      "away_attack_strength": 0.8220324794910431,
+      "away_defense_strength": 1.1800725876942957
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "excelsior",
+      "home_matches": 48,
+      "away_matches": 47,
+      "home_attack_strength": 0.7909730931478737,
+      "home_defense_strength": 1.0901915763794217,
+      "away_attack_strength": 0.7884936760878499,
+      "away_defense_strength": 1.4013930203874336
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "fc emmen",
+      "home_matches": 17,
+      "away_matches": 17,
+      "home_attack_strength": 0.6946528332003192,
+      "home_defense_strength": 0.9978704168759418,
+      "away_attack_strength": 0.821034655951783,
+      "away_defense_strength": 1.3034636871508378
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "feyenoord",
+      "home_matches": 82,
+      "away_matches": 81,
+      "home_attack_strength": 1.3832623924802696,
+      "home_defense_strength": 0.7029019476533288,
+      "away_attack_strength": 1.6297496035530672,
+      "away_defense_strength": 0.6950151098038864
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "for sittard",
+      "home_matches": 81,
+      "away_matches": 82,
+      "home_attack_strength": 0.7936771971986335,
+      "home_defense_strength": 1.1247411102771459,
+      "away_attack_strength": 0.7765835147050616,
+      "away_defense_strength": 1.1556087611953534
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "go ahead eagles",
+      "home_matches": 82,
+      "away_matches": 81,
+      "home_attack_strength": 1.025520971889687,
+      "home_defense_strength": 1.005815056643786,
+      "away_attack_strength": 0.8184244832081445,
+      "away_defense_strength": 1.0041563169740937
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "groningen",
+      "home_matches": 64,
+      "away_matches": 65,
+      "home_attack_strength": 0.8022024917974637,
+      "home_defense_strength": 0.9604958424019197,
+      "away_attack_strength": 0.7555644234672464,
+      "away_defense_strength": 1.2082071521499085
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "heerenveen",
+      "home_matches": 82,
+      "away_matches": 81,
+      "home_attack_strength": 0.9409639088410038,
+      "home_defense_strength": 1.1122439868296221,
+      "away_attack_strength": 0.851539794242631,
+      "away_defense_strength": 1.0501986244249755
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "heracles",
+      "home_matches": 64,
+      "away_matches": 65,
+      "home_attack_strength": 0.8997683337767136,
+      "home_defense_strength": 1.247035269825325,
+      "away_attack_strength": 0.6243506739230648,
+      "away_defense_strength": 1.2643409242475594
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "nac breda",
+      "home_matches": 31,
+      "away_matches": 30,
+      "home_attack_strength": 0.790523257003704,
+      "home_defense_strength": 1.0175147136473104,
+      "away_attack_strength": 0.6564936953131195,
+      "away_defense_strength": 1.181049691267274
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "nijmegen",
+      "home_matches": 81,
+      "away_matches": 82,
+      "home_attack_strength": 1.0567760969179587,
+      "home_defense_strength": 1.075068143725416,
+      "away_attack_strength": 1.063122942128467,
+      "away_defense_strength": 0.8694156247228872
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "psv eindhoven",
+      "home_matches": 82,
+      "away_matches": 81,
+      "home_attack_strength": 1.7475082025361355,
+      "home_defense_strength": 0.7683966739215358,
+      "away_attack_strength": 1.8367202975186088,
+      "away_defense_strength": 0.7015925822968694
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "sparta rotterdam",
+      "home_matches": 81,
+      "away_matches": 82,
+      "home_attack_strength": 0.8002546696916165,
+      "home_defense_strength": 0.9840010383805776,
+      "away_attack_strength": 0.9485071711591049,
+      "away_defense_strength": 0.8368936773964706
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "telstar",
+      "home_matches": 13,
+      "away_matches": 14,
+      "home_attack_strength": 0.9663474328278798,
+      "home_defense_strength": 1.2230274329721844,
+      "away_attack_strength": 0.8325190630564815,
+      "away_defense_strength": 0.9224225495175216
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "twente",
+      "home_matches": 82,
+      "away_matches": 81,
+      "home_attack_strength": 1.2076438769176199,
+      "home_defense_strength": 0.7110887884368546,
+      "away_attack_strength": 1.1247411102771459,
+      "away_defense_strength": 0.7607898347337176
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "utrecht",
+      "home_matches": 81,
+      "away_matches": 82,
+      "home_attack_strength": 0.9449590645372454,
+      "home_defense_strength": 0.8680974497598745,
+      "away_attack_strength": 1.128617668396674,
+      "away_defense_strength": 0.9019375720493038
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "vitesse",
+      "home_matches": 51,
+      "away_matches": 51,
+      "home_attack_strength": 0.7209882722144819,
+      "home_defense_strength": 1.1846189207365347,
+      "away_attack_strength": 0.859920489661102,
+      "away_defense_strength": 1.0384906732317016
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "volendam",
+      "home_matches": 48,
+      "away_matches": 47,
+      "home_attack_strength": 0.8536939915631055,
+      "home_defense_strength": 1.3928122981990385,
+      "away_attack_strength": 0.6545271905392448,
+      "away_defense_strength": 1.3162446492055428
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "waalwijk",
+      "home_matches": 68,
+      "away_matches": 68,
+      "home_attack_strength": 0.8447095392111563,
+      "home_defense_strength": 1.1426220624388697,
+      "away_attack_strength": 0.8420788284120647,
+      "away_defense_strength": 1.1682173310370898
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "willem ii",
+      "home_matches": 34,
+      "away_matches": 34,
+      "home_attack_strength": 0.7201193326492608,
+      "home_defense_strength": 1.0150080122455813,
+      "away_attack_strength": 0.6816866374877425,
+      "away_defense_strength": 1.1103827005662599
+    },
+    {
+      "league": "Eredivisie",
+      "team_norm": "zwolle",
+      "home_matches": 64,
+      "away_matches": 65,
+      "home_attack_strength": 0.6965061629866098,
+      "home_defense_strength": 1.001430046319549,
+      "away_attack_strength": 0.8968715383609804,
+      "away_defense_strength": 1.19216893155058
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "alaves",
+      "home_matches": 71,
+      "away_matches": 71,
+      "home_attack_strength": 0.7126496168087488,
+      "home_defense_strength": 0.9291857527203535,
+      "away_attack_strength": 0.7817479569784074,
+      "away_defense_strength": 1.1690347024885903
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "almeria",
+      "home_matches": 38,
+      "away_matches": 38,
+      "home_attack_strength": 0.9281277728482696,
+      "home_defense_strength": 1.3036120068387909,
+      "away_attack_strength": 0.9724933451641526,
+      "away_defense_strength": 1.3865720201123928
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "ath bilbao",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 1.0673330556712481,
+      "home_defense_strength": 0.813035219065227,
+      "away_attack_strength": 0.9318881360408774,
+      "away_defense_strength": 0.8104956268221575
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "ath madrid",
+      "home_matches": 91,
+      "away_matches": 89,
+      "home_attack_strength": 1.4001236858379715,
+      "home_defense_strength": 0.8048227421049722,
+      "away_attack_strength": 1.264782704633274,
+      "away_defense_strength": 0.7417069920751804
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "barcelona",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 1.574066361238373,
+      "home_defense_strength": 0.7398949624648268,
+      "away_attack_strength": 1.73643095864528,
+      "away_defense_strength": 0.7549632097737055
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "betis",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 1.0881577120644175,
+      "home_defense_strength": 0.9593157322660274,
+      "away_attack_strength": 1.096453713391778,
+      "away_defense_strength": 0.8799111481327224
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "cadiz",
+      "home_matches": 57,
+      "away_matches": 57,
+      "home_attack_strength": 0.6882260596546311,
+      "home_defense_strength": 1.0328291917142092,
+      "away_attack_strength": 0.6330895585250986,
+      "away_defense_strength": 1.0963893249607537
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "celta",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 0.9493266694432875,
+      "home_defense_strength": 1.0415985209414778,
+      "away_attack_strength": 1.0324559888664275,
+      "away_defense_strength": 1.025683742884909
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "elche",
+      "home_matches": 52,
+      "away_matches": 52,
+      "home_attack_strength": 0.8589569160997733,
+      "home_defense_strength": 1.1039654886344783,
+      "away_attack_strength": 0.7605110336817655,
+      "away_defense_strength": 1.2557823129251702
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "espanol",
+      "home_matches": 71,
+      "away_matches": 71,
+      "home_attack_strength": 0.8934814432101956,
+      "home_defense_strength": 1.156013130784886,
+      "away_attack_strength": 0.9518684905268067,
+      "away_defense_strength": 1.1518126237836908
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "getafe",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 0.6994307927252534,
+      "home_defense_strength": 0.8770329435905772,
+      "away_attack_strength": 0.7856076228400769,
+      "away_defense_strength": 0.9285020130501179
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "girona",
+      "home_matches": 71,
+      "away_matches": 71,
+      "home_attack_strength": 1.2293119779557393,
+      "home_defense_strength": 1.2013786063977923,
+      "away_attack_strength": 1.087964917365526,
+      "away_defense_strength": 1.022647033496943
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "granada",
+      "home_matches": 38,
+      "away_matches": 38,
+      "home_attack_strength": 0.8541851523217984,
+      "home_defense_strength": 1.3620447118401975,
+      "away_attack_strength": 0.8751055034951415,
+      "away_defense_strength": 1.34220644779651
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "las palmas",
+      "home_matches": 38,
+      "away_matches": 38,
+      "home_attack_strength": 0.7802425317953269,
+      "home_defense_strength": 1.1283138918345705,
+      "away_attack_strength": 0.7971952301599327,
+      "away_defense_strength": 1.0464359656906241
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "leganes",
+      "home_matches": 19,
+      "away_matches": 19,
+      "home_attack_strength": 0.8757873519778281,
+      "home_defense_strength": 1.1922644396511994,
+      "away_attack_strength": 0.8272403812473499,
+      "away_defense_strength": 1.0269589317208365
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "levante",
+      "home_matches": 33,
+      "away_matches": 33,
+      "home_attack_strength": 0.89198606271777,
+      "home_defense_strength": 1.3751775546625553,
+      "away_attack_strength": 1.0473843314839322,
+      "away_defense_strength": 1.3233781317405011
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "mallorca",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 0.775787866166875,
+      "home_defense_strength": 0.9227456039658273,
+      "away_attack_strength": 0.7581800266149268,
+      "away_defense_strength": 1.1020408163265305
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "osasuna",
+      "home_matches": 89,
+      "away_matches": 91,
+      "home_attack_strength": 0.903008626130865,
+      "home_defense_strength": 1.1169941449046303,
+      "away_attack_strength": 0.8319732919036056,
+      "away_defense_strength": 0.9328660757232186
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "oviedo",
+      "home_matches": 14,
+      "away_matches": 14,
+      "home_attack_strength": 0.5491651205936919,
+      "home_defense_strength": 0.9337979094076655,
+      "away_attack_strength": 0.8523462600117653,
+      "away_defense_strength": 1.2912801484230056
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "real madrid",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 1.5671248091073164,
+      "home_defense_strength": 0.6941823020895765,
+      "away_attack_strength": 1.5992929775195295,
+      "away_defense_strength": 0.6924892405941969
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "sevilla",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 0.9354435651811744,
+      "home_defense_strength": 1.1055962454668278,
+      "away_attack_strength": 1.0324559888664275,
+      "away_defense_strength": 0.970151325836457
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "sociedad",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 0.8799111481327224,
+      "home_defense_strength": 0.8678904115155271,
+      "away_attack_strength": 1.0415985209414778,
+      "away_defense_strength": 0.8660280438706095
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "valencia",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 0.900735804525892,
+      "home_defense_strength": 0.9227456039658273,
+      "away_attack_strength": 0.8678904115155271,
+      "away_defense_strength": 1.1020408163265305
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "valladolid",
+      "home_matches": 38,
+      "away_matches": 38,
+      "home_attack_strength": 0.6471458148476782,
+      "home_defense_strength": 1.2841344385049884,
+      "away_attack_strength": 0.6998073884909214,
+      "away_defense_strength": 1.593611357586513
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "vallecano",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 0.859086491739553,
+      "home_defense_strength": 1.0598835850915778,
+      "away_attack_strength": 0.7216098983147267,
+      "away_defense_strength": 0.9354435651811744
+    },
+    {
+      "league": "LaLiga",
+      "team_norm": "villarreal",
+      "home_matches": 90,
+      "away_matches": 90,
+      "home_attack_strength": 1.3727613494377344,
+      "home_defense_strength": 1.0598835850915778,
+      "away_attack_strength": 1.2061640982923783,
+      "away_defense_strength": 0.9076773566569485
+    }
+  ]
+}

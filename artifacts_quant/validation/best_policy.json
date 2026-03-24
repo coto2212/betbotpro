@@ -1,0 +1,18 @@
+{
+  "name": "goals_ou_under_2_5_e+0.020_v+0.020_p0.54_o1.55-2.8_mr-0.03_w8",
+  "market_scope": "goals_ou_under_2_5",
+  "min_edge": 0.02,
+  "min_ev": 0.02,
+  "min_model_prob": 0.54,
+  "min_odds": 1.55,
+  "max_odds": 2.8,
+  "min_market_roi": -0.03,
+  "max_picks_per_window": 8,
+  "league_filter_mode": "top_profit_5",
+  "allowed_leagues": [
+    "EPL",
+    "LaLiga",
+    "Championship",
+    "Eredivisie"
+  ]
+}

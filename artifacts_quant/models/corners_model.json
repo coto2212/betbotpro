@@ -1,0 +1,40 @@
+{
+  "global_total_avg": 10.0645826549441,
+  "league_table": [
+    {
+      "league": "BelgianPro",
+      "home_avg": 5.542407660738714,
+      "away_avg": 4.534199726402189,
+      "total_avg": 10.076607387140903,
+      "matches": 1462
+    },
+    {
+      "league": "Championship",
+      "home_avg": 5.642508449117536,
+      "away_avg": 4.5268494179496805,
+      "total_avg": 10.169357867067218,
+      "matches": 2663
+    },
+    {
+      "league": "EPL",
+      "home_avg": 5.630422844590884,
+      "away_avg": 4.697968149368479,
+      "total_avg": 10.328390993959363,
+      "matches": 1821
+    },
+    {
+      "league": "Eredivisie",
+      "home_avg": 5.666666666666667,
+      "away_avg": 4.576005453306067,
+      "total_avg": 10.242672119972733,
+      "matches": 1467
+    },
+    {
+      "league": "LaLiga",
+      "home_avg": 5.361666666666666,
+      "away_avg": 4.126111111111111,
+      "total_avg": 9.487777777777778,
+      "matches": 1800
+    }
+  ]
+}

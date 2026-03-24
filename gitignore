@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data / outputs
+artifacts/
+artifacts_*/
+artifacts_quant/
+artifacts_quant*/
+artifacts_progress_test/
+artifacts_v*/
+tmp_out_small/
+data/live/
+data/cache/
+
+# Logs
+*.log
+
+# Large generated files
+*.joblib
+*.zip

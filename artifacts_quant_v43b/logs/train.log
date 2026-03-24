@@ -1,0 +1,11 @@
+[cyan][1/6][/cyan] Cargando histórico — data/historical.csv | elapsed 00:00
+[cyan][2/6][/cyan] Construyendo registry | elapsed 00:00
+[cyan][3/6][/cyan] Autotune walk-forward — rows=9213 | elapsed 00:00
+[blue]walkforward_windows[/blue] 0/8 (0%) | phase 00:00 | ETA 00:00 | markets=18
+[blue]window[/blue] 1/8 (12%) | phase 00:00 | ETA 00:00 | train_rows=3843 | valid_rows=658
+[blue]window[/blue] 2/8 (25%) | phase 00:04 | ETA 00:13 | train_rows=3827 | valid_rows=841
+[blue]window[/blue] 3/8 (38%) | phase 00:09 | ETA 00:16 | train_rows=3800 | valid_rows=431
+[blue]window[/blue] 4/8 (50%) | phase 00:13 | ETA 00:13 | train_rows=3852 | valid_rows=635
+[blue]window[/blue] 5/8 (62%) | phase 00:17 | ETA 00:10 | train_rows=3675 | valid_rows=812
+[blue]window[/blue] 6/8 (75%) | phase 00:22 | ETA 00:07 | train_rows=3867 | valid_rows=482
+[blue]window[/blue] 7/8 (88%) | phase 00:26 | ETA 00:03 | train_rows=3859 | valid_rows=611

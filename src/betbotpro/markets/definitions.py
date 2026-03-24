@@ -1,0 +1,5 @@
+GOALS_FAMILY = "goals_ou"
+BTTS_FAMILY = "btts"
+MATCH_ODDS_FAMILY = "match_odds"
+DRAW_NO_BET_FAMILY = "draw_no_bet"
+CORNERS_FAMILY = "corners_ou"

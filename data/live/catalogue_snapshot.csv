@@ -1,0 +1,78 @@
+betfair_market_type,competition_name,canonical_league,league_supported
+MATCH_ODDS,Turkish 2 Lig,,False
+OVER_UNDER_35,Turkish 2 Lig,,False
+OVER_UNDER_25,Turkish 2 Lig,,False
+OVER_UNDER_45,Turkish 2 Lig,,False
+MATCH_ODDS,Gambian GFA League 1st Division,,False
+OVER_UNDER_35,Gambian GFA League 1st Division,,False
+OVER_UNDER_25,Gambian GFA League 1st Division,,False
+OVER_UNDER_45,Gambian GFA League 1st Division,,False
+OVER_UNDER_45,UEFA Women's Champions League,,False
+OVER_UNDER_25,UEFA Women's Champions League,,False
+OVER_UNDER_35,UEFA Women's Champions League,,False
+MATCH_ODDS,UEFA Women's Champions League,,False
+MATCH_ODDS,Dutch Eerste Divisie,,False
+OVER_UNDER_35,Dutch Eerste Divisie,,False
+OVER_UNDER_25,Dutch Eerste Divisie,,False
+OVER_UNDER_45,Dutch Eerste Divisie,,False
+MATCH_ODDS,English Sky Bet League 1,,False
+OVER_UNDER_35,English Sky Bet League 1,,False
+OVER_UNDER_25,English Sky Bet League 1,,False
+OVER_UNDER_45,English Sky Bet League 1,,False
+MATCH_ODDS,English Sky Bet League 2,,False
+OVER_UNDER_35,English Sky Bet League 2,,False
+OVER_UNDER_25,English Sky Bet League 2,,False
+OVER_UNDER_45,English Sky Bet League 2,,False
+MATCH_ODDS,English National League,,False
+OVER_UNDER_35,English National League,,False
+OVER_UNDER_25,English National League,,False
+OVER_UNDER_45,English National League,,False
+MATCH_ODDS,Scottish Championship,Championship,False
+OVER_UNDER_35,Scottish Championship,Championship,False
+OVER_UNDER_25,Scottish Championship,Championship,False
+OVER_UNDER_45,Scottish Championship,Championship,False
+DRAW_NO_BET,English Sky Bet League 2,,False
+DRAW_NO_BET,UEFA Women's Champions League,,False
+MATCH_ODDS,Colombian Primera A,,False
+OVER_UNDER_35,Colombian Primera A,,False
+OVER_UNDER_25,Colombian Primera A,,False
+OVER_UNDER_45,Colombian Primera A,,False
+MATCH_ODDS,US USL League One,,False
+OVER_UNDER_35,US USL League One,,False
+OVER_UNDER_25,US USL League One,,False
+OVER_UNDER_45,US USL League One,,False
+OVER_UNDER_45,Uruguayan Primera Division,LaLiga,True
+OVER_UNDER_25,Uruguayan Primera Division,LaLiga,True
+OVER_UNDER_35,Uruguayan Primera Division,LaLiga,True
+MATCH_ODDS,Uruguayan Primera Division,LaLiga,True
+OVER_UNDER_45,Brazilian Copa do Nordeste,,False
+OVER_UNDER_25,Brazilian Copa do Nordeste,,False
+OVER_UNDER_35,Brazilian Copa do Nordeste,,False
+MATCH_ODDS,Brazilian Copa do Nordeste,,False
+OVER_UNDER_45,Austrian Regionalliga,,False
+OVER_UNDER_25,Austrian Regionalliga,,False
+OVER_UNDER_35,Austrian Regionalliga,,False
+MATCH_ODDS,Austrian Regionalliga,,False
+OVER_UNDER_45,Argentinian Primera Division,LaLiga,True
+OVER_UNDER_25,Argentinian Primera Division,LaLiga,True
+OVER_UNDER_35,Argentinian Primera Division,LaLiga,True
+MATCH_ODDS,Argentinian Primera Division,LaLiga,True
+OVER_UNDER_25,UEFA U21 Euro Qualifiers,,False
+MATCH_ODDS,UEFA U21 Euro Qualifiers,,False
+OVER_UNDER_25,FIFA World Cup Qualifiers - Europe,,False
+MATCH_ODDS,FIFA World Cup Qualifiers - Europe,,False
+OVER_UNDER_45,FIFA World Cup Qualifiers - Europe,,False
+OVER_UNDER_35,FIFA World Cup Qualifiers - Europe,,False
+OVER_UNDER_25,UEFA Nations League Playoffs,,False
+MATCH_ODDS,UEFA Nations League Playoffs,,False
+OVER_UNDER_25,Friendlies International,,False
+MATCH_ODDS,Friendlies International,,False
+OVER_UNDER_45,Friendlies International,,False
+OVER_UNDER_35,Friendlies International,,False
+MATCH_ODDS,Japanese J. League 100 Year Vision,,False
+OVER_UNDER_25,Japanese J. League 100 Year Vision,,False
+MATCH_ODDS,Spanish Segunda Division,,False
+MATCH_ODDS,Scottish League Two,,False
+OVER_UNDER_25,Scottish League One,,False
+MATCH_ODDS,Scottish League One,,False
+OVER_UNDER_25,Spanish Segunda Division,,False

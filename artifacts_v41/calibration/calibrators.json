@@ -1,0 +1,113 @@
+{
+  "method": "sigmoid",
+  "markets": {
+    "goals_ou_over_1_5": {
+      "kind": "sigmoid",
+      "coef": 10.333830971341913,
+      "intercept": 0.18371914025044045,
+      "method": "sigmoid"
+    },
+    "goals_ou_under_1_5": {
+      "kind": "sigmoid",
+      "coef": 10.333830971341909,
+      "intercept": -0.18371914025043942,
+      "method": "sigmoid"
+    },
+    "goals_ou_over_2_5": {
+      "kind": "sigmoid",
+      "coef": 10.53837123246153,
+      "intercept": -0.0649317349368967,
+      "method": "sigmoid"
+    },
+    "goals_ou_under_2_5": {
+      "kind": "sigmoid",
+      "coef": 10.538371232461534,
+      "intercept": 0.06493173493690019,
+      "method": "sigmoid"
+    },
+    "goals_ou_over_3_5": {
+      "kind": "sigmoid",
+      "coef": 10.119695341794566,
+      "intercept": -0.19555644990632692,
+      "method": "sigmoid"
+    },
+    "goals_ou_under_3_5": {
+      "kind": "sigmoid",
+      "coef": 10.119695341794568,
+      "intercept": 0.19555644990632987,
+      "method": "sigmoid"
+    },
+    "goals_ou_over_4_5": {
+      "kind": "sigmoid",
+      "coef": 9.2952555459418,
+      "intercept": -0.29688084486925526,
+      "method": "sigmoid"
+    },
+    "goals_ou_under_4_5": {
+      "kind": "sigmoid",
+      "coef": 9.295255545941798,
+      "intercept": 0.29688084486925664,
+      "method": "sigmoid"
+    },
+    "btts_yes": {
+      "kind": "sigmoid",
+      "coef": 7.106666627618369,
+      "intercept": -2.6137415823640358,
+      "method": "sigmoid"
+    },
+    "match_odds_home": {
+      "kind": "sigmoid",
+      "coef": 10.602588700248642,
+      "intercept": -5.361200788239656,
+      "method": "sigmoid"
+    },
+    "match_odds_draw": {
+      "kind": "sigmoid",
+      "coef": 3.6883629111633573,
+      "intercept": -6.292923753888697,
+      "method": "sigmoid"
+    },
+    "match_odds_away": {
+      "kind": "sigmoid",
+      "coef": 10.451031079113971,
+      "intercept": -5.392801779757553,
+      "method": "sigmoid"
+    },
+    "draw_no_bet_home": {
+      "kind": "sigmoid",
+      "coef": 10.602588700248642,
+      "intercept": -5.361200788239656,
+      "method": "sigmoid"
+    },
+    "draw_no_bet_away": {
+      "kind": "sigmoid",
+      "coef": 10.451031079113971,
+      "intercept": -5.392801779757553,
+      "method": "sigmoid"
+    },
+    "corners_ou_over_8_5": {
+      "kind": "sigmoid",
+      "coef": 9.411449026773392,
+      "intercept": 0.05937664177443816,
+      "method": "sigmoid"
+    },
+    "corners_ou_under_8_5": {
+      "kind": "sigmoid",
+      "coef": 9.411449026773395,
+      "intercept": -0.05937664177443703,
+      "method": "sigmoid"
+    },
+    "corners_ou_over_9_5": {
+      "kind": "sigmoid",
+      "coef": 9.444008453552133,
+      "intercept": 0.0038030561222030176,
+      "method": "sigmoid"
+    },
+    "corners_ou_under_9_5": {
+      "kind": "sigmoid",
+      "coef": 9.444008453552126,
+      "intercept": -0.003803056122201054,
+      "method": "sigmoid"
+    }
+  }
+}

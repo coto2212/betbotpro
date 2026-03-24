@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "betbotpro"
+version = "4.0.0"
+description = "BetBotPro v4 multi-market engine scaffold"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2",
+  "numpy>=1.26",
+  "scikit-learn>=1.5",
+  "scipy>=1.13",
+  "requests>=2.32",
+  "python-dotenv>=1.0",
+  "typer>=0.12",
+  "pydantic>=2.8",
+  "pydantic-settings>=2.4",
+  "joblib>=1.4",
+  "rich>=13.7",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

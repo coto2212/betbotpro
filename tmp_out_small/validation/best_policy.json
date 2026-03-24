@@ -1,0 +1,8 @@
+{
+  "name": "p_e+0.000_v+0.005_p0.54_o2.4",
+  "min_edge": 0.0,
+  "min_ev": 0.005,
+  "min_model_prob": 0.54,
+  "max_odds": 2.4,
+  "min_market_roi": -0.03
+}

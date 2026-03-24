@@ -1,0 +1,10 @@
+{
+  "project": "betbotpro_v4_0_0_market_engine",
+  "version": "4.1.0",
+  "generated_at_utc": "2026-03-23T14:17:30+00:00",
+  "artifacts": {
+    "goals_poisson": "goals_poisson.json",
+    "match_odds": "match_odds_model.json",
+    "corners": "corners_model.json"
+  }
+}

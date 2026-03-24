@@ -1,0 +1,72 @@
+{
+  "best_policy": {
+    "name": "goals_ou_under_2_5_e+0.020_v+0.020_p0.54_o1.55-2.8_mr-0.03_w8",
+    "market_scope": "goals_ou_under_2_5",
+    "min_edge": 0.02,
+    "min_ev": 0.02,
+    "min_model_prob": 0.54,
+    "min_odds": 1.55,
+    "max_odds": 2.8,
+    "min_market_roi": -0.03,
+    "max_picks_per_window": 8,
+    "league_filter_mode": "top_profit_5",
+    "allowed_leagues": [
+      "EPL",
+      "LaLiga",
+      "Championship",
+      "Eredivisie"
+    ]
+  },
+  "filter_path": [
+    {
+      "stage": "base_profit_candidates",
+      "rows": 10612
+    },
+    {
+      "stage": "market_scope",
+      "rows": 5306
+    },
+    {
+      "stage": "min_odds<=odds<=max_odds",
+      "rows": 4702
+    },
+    {
+      "stage": "edge>=min_edge",
+      "rows": 1224
+    },
+    {
+      "stage": "ev>=min_ev",
+      "rows": 1224
+    },
+    {
+      "stage": "model_prob>=min_model_prob",
+      "rows": 545
+    },
+    {
+      "stage": "market_roi>=min_market_roi",
+      "rows": 545
+    }
+  ],
+  "leaderboard_rows": 72003,
+  "nonzero_policy_rows": 36003,
+  "best_positive_profit_policies": 36003,
+  "median_nonzero_roi": 0.25958333333333333,
+  "median_nonzero_picks": 64.0,
+  "best_policy_summary": {
+    "picks": 50,
+    "profit": 81.4,
+    "stake": 200.0,
+    "roi": 0.40700000000000003,
+    "markets": 1,
+    "avg_odds": 2.1435999999999997,
+    "holdout_windows": [
+      6,
+      7,
+      8
+    ],
+    "train_picks": 38,
+    "holdout_picks": 12,
+    "holdout_profit": 50.16,
+    "holdout_roi": 1.045
+  }
+}
